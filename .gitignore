@@ -1,0 +1,21 @@
+# Rapports et sorties générés
+*.html
+*.csv
+*.log
+
+# Résultats d'analyse
+PSScriptAnalyzerResults.*
+
+# Dossiers d'environnement
+.vscode/
+.vs/
+
+# Fichiers temporaires
+*.tmp
+~$*
+
+# Secrets locaux
+*.key
+*.pfx
+*.cred
+*.clixml
